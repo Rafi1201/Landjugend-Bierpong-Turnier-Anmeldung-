@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bierpong Turnier Anmeldung</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f3f3;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 500px;
+      margin: 50px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+    input, button {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    p.info {
+      text-align: center;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Bierpong Turnier Anmeldung</h2>
+    <p class="info">Start: 18:00 Uhr · Landjugend Albersdorf · Teilnahme ab 16 · 15€ pro Team</p>
+    <form action="https://formsubmit.io/send/rafael.stuempfl@freenet.de" method="POST">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+
+      <label for="team">Teamname</label>
+      <input type="text" id="team" name="Teamname" required>
+
+      <label for="spieler1">Spieler 1 - Name</label>
+      <input type="text" id="spieler1" name="Spieler 1" required>
+
+      <label for="geb1">Spieler 1 - Geburtsdatum</label>
+      <input type="date" id="geb1" name="Geburtsdatum 1" required>
+
+      <label for="spieler2">Spieler 2 - Name</label>
+      <input type="text" id="spieler2" name="Spieler 2" required>
+
+      <label for="geb2">Spieler 2 - Geburtsdatum</label>
+      <input type="date" id="geb2" name="Geburtsdatum 2" required>
+
+      <button type="submit">Anmelden</button>
+    </form>
+  </div>
+</body>
+</html>
